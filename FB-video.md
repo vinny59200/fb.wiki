@@ -41,6 +41,6 @@
 
 <img src="http://www.tutovids.net/images/save.png" alt="Enregistrer la vid&eacute;o sur votre ordinateur">
 <p class="conc_title"> Conclusion</p>
-					<p class="conc_post">Vous pouvez simplement t&eacute;l&eacute;charger et enregistrer une vid&eacute;o de Facebook, tout en obtenant l'URL de la vid&eacute;o, puis les rediriger vers la version mobile de Facebook en changeant <strong>Web</strong> ou <strong>www</strong>par <strong>m</strong> . Une fois l&agrave;, jouer &agrave; nouveau la vid&eacute;o et en cours de lecture, faites un clic droit dessus et s&eacute;lectionnez l'option <strong>Enregistrer la vid&eacute;o sous ...</strong>.</p>
+					<p class="conc_post">Vous pouvez simplement t&eacute;l&eacute;charger et enregistrer une vid&eacute;o de Facebook, tout en obtenant l'URL de la vid&eacute;o, puis les rediriger vers la version mobile de Facebook en changeant <strong>Web</strong> ou <strong>www</strong> par <strong>m</strong> <br>. Une fois l&agrave;, jouer &agrave; nouveau la vid&eacute;o et en cours de lecture, faites un clic droit dessus et s&eacute;lectionnez l'option <strong>Enregistrer la vid&eacute;o sous ...</strong>.</p>
 					
 					</div>
