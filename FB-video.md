@@ -23,7 +23,7 @@
 <img src="http://www.tutovids.net/images/paste-video-url.png" alt="pâte vid&eacute;o url">
 
 <p class="step_by_step">
-<span class="num_circle">5 Modifier<strong> www</strong> ou<strong> web</strong> &agrave;<strong> m</strong> comme indiqu&eacute; ci-dessous puis appuyez sur<strong> Entr&eacute;e</strong> de votre clavier pour rediriger vers la version mobile de Facebook.
+<span class="num_circle">5 Modifier<strong> www</strong> ou<strong> web</strong> par<strong> m</strong> comme indiqu&eacute; ci-dessous puis appuyez sur<strong> Entr&eacute;e</strong> de votre clavier pour rediriger vers la version mobile de Facebook.
 </p>
 
 <img src="http://www.tutovids.net/images/web-to-m.png" alt="Changer www &agrave; m">
@@ -41,6 +41,6 @@
 
 <img src="http://www.tutovids.net/images/save.png" alt="Enregistrer la vid&eacute;o sur votre ordinateur">
 <p class="conc_title"> Conclusion</p>
-					<p class="conc_post">Vous pouvez simplement t&eacute;l&eacute;charger et enregistrer une vid&eacute;o de Facebook, tout en obtenant l'URL de la vid&eacute;o, puis les rediriger vers la version mobile de Facebook en changeant <strong>Web</strong> ou <strong>www</strong> &agrave; <strong>m</strong> . Une fois l&agrave;, jouer &agrave; nouveau la vid&eacute;o et en cours de lecture, un clic droit dessus et s&eacute;lectionnez <strong>Enregistrer la vid&eacute;o sous ...</strong> option.</p>
+					<p class="conc_post">Vous pouvez simplement t&eacute;l&eacute;charger et enregistrer une vid&eacute;o de Facebook, tout en obtenant l'URL de la vid&eacute;o, puis les rediriger vers la version mobile de Facebook en changeant <strong>Web</strong> ou <strong>www</strong>par <strong>m</strong> . Une fois l&agrave;, jouer &agrave; nouveau la vid&eacute;o et en cours de lecture, faites un clic droit dessus et s&eacute;lectionnez <strong>Enregistrer la vid&eacute;o sous ...</strong> option.</p>
 					
 					</div>
